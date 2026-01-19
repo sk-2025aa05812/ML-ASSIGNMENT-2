@@ -17,6 +17,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import LabelEncoder
 import xgboost as xgb
 import warnings
+import os
 warnings.filterwarnings('ignore')
 
 # ==============================================================================
@@ -41,7 +42,10 @@ page = st.sidebar.radio("Navigation", ["📊 Overview", "📈 Results", "🔍 Mo
 @st.cache_data
 def load_data():
     """Load preprocessed results"""
-    results = pd.read_csv('classifier_results.csv', index_col=0)
+    # Get the directory of the current script
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    csv_path = os.path.join(script_dir, 'classifier_results.csv')
+    results = pd.read_csv(csv_path, index_col=0)
     return results
 
 results_df = load_data()
