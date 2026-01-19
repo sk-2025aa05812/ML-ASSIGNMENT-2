@@ -1,0 +1,51 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data Files (exclude large files)
+*.csv
+*.xlsx
+*.xls
+
+# Model Files (exclude large PKL files but keep Python scripts)
+*.pkl
+*.joblib
+*.h5
+model/__pycache__/
+
+# Logs and Temporary Files
+*.log
+logs/
+tmp/
+temp/
+
+# Environment Variables (NEVER commit credentials!)
+.env
+.env.local
+.env.*.local
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
