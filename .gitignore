@@ -15,8 +15,8 @@ __pycache__/
 *~
 .DS_Store
 
-# Data Files (exclude large files)
-*.csv
+# Data Files (exclude large files, but keep results)
+# *.csv  # Commented out - need classifier_results.csv for deployment
 *.xlsx
 *.xls
 
